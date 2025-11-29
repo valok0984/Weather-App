@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather Info App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Weather Info</h1>
+
+    <div class="search-card">
+      <input id="cityInput" type="text" placeholder="Enter city name (e.g., Delhi)" />
+      <button id="searchBtn">Search</button>
+      <button id="geoBtn" title="Use current location">Use My Location</button>
+    </div>
+
+    <section id="result" class="result hidden">
+      <div class="top">
+        <div class="city">
+          <h2 id="cityName"></h2>
+          <p id="description"></p>
+        </div>
+        <div class="temp">
+          <img id="weatherIcon" src="" alt="icon" />
+          <div>
+            <p id="temp"></p>
+            <p id="feelsLike" class="muted"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="details">
+        <div class="detail">
+          <strong>Humidity</strong>
+          <span id="humidity"></span>
+        </div>
+        <div class="detail">
+          <strong>Wind</strong>
+          <span id="wind"></span>
+        </div>
+        <div class="detail">
+          <strong>Pressure</strong>
+          <span id="pressure"></span>
+        </div>
+        <div class="detail">
+          <strong>Sunrise</strong>
+          <span id="sunrise"></span>
+        </div>
+      </div>
+    </section>
+
+    <p id="message" class="message"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
